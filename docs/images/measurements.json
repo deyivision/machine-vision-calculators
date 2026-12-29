@@ -1,0 +1,83 @@
+{
+  "calibration": {
+    "square_mm": 5.0,
+    "inner_corners": [
+      7,
+      5
+    ],
+    "median_square_px": 49.9981,
+    "mm_per_px": 0.10000383010274594
+  },
+  "threshold": 131.0,
+  "objects": [
+    {
+      "id": 1,
+      "center_px": [
+        680.5,
+        200.5
+      ],
+      "length_px": 220.23,
+      "width_px": 120.19,
+      "length_mm": 22.024,
+      "width_mm": 12.02,
+      "area_mm2": 263.98,
+      "equivalent_diameter_mm": 18.333
+    },
+    {
+      "id": 2,
+      "center_px": [
+        929.5,
+        439.5
+      ],
+      "length_px": 160.0,
+      "width_px": 80.0,
+      "length_mm": 16.001,
+      "width_mm": 8.0,
+      "area_mm2": 128.01,
+      "equivalent_diameter_mm": 12.767
+    },
+    {
+      "id": 3,
+      "center_px": [
+        650.0,
+        510.0
+      ],
+      "length_px": 139.59,
+      "width_px": 139.59,
+      "length_mm": 13.96,
+      "width_mm": 13.96,
+      "area_mm2": 153.742,
+      "equivalent_diameter_mm": 13.991
+    }
+  ],
+  "skipped_border_objects": 0,
+  "synthetic_ground_truth": [
+    {
+      "object": "rotated plate",
+      "expected_mm": [
+        22.0,
+        12.0
+      ],
+      "measured_mm": [
+        22.024,
+        12.02
+      ]
+    },
+    {
+      "object": "disk",
+      "expected_diameter_mm": 14.0,
+      "measured_diameter_mm": 13.991
+    },
+    {
+      "object": "plate",
+      "expected_mm": [
+        16.0,
+        8.0
+      ],
+      "measured_mm": [
+        16.001,
+        8.0
+      ]
+    }
+  ]
+}

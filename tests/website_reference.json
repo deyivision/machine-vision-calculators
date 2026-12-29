@@ -1,0 +1,1928 @@
+[
+  {
+    "kind": "line",
+    "input": [
+      51.2,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 512,
+      "sensorPixels": 1024,
+      "actualObjectPixelMm": 0.05,
+      "lineRateKHz": 20,
+      "linePeriodUs": 50
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      102.4,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 1024,
+      "sensorPixels": 1024,
+      "actualObjectPixelMm": 0.1,
+      "lineRateKHz": 10,
+      "linePeriodUs": 100
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      102.5,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 1025,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.050048828125,
+      "lineRateKHz": 19.98048780487805,
+      "linePeriodUs": 50.048828125
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      204.8,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 2048,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.1,
+      "lineRateKHz": 10,
+      "linePeriodUs": 100
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      409.6,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 4096,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.1,
+      "lineRateKHz": 10,
+      "linePeriodUs": 100
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      819.2,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 8192,
+      "sensorPixels": 8192,
+      "actualObjectPixelMm": 0.1,
+      "lineRateKHz": 10,
+      "linePeriodUs": 100
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1638.4,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 16384,
+      "sensorPixels": 16384,
+      "actualObjectPixelMm": 0.1,
+      "lineRateKHz": 10,
+      "linePeriodUs": 100
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1638.5,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 16385,
+      "sensorPixels": null,
+      "actualObjectPixelMm": 0.1,
+      "lineRateKHz": 10,
+      "linePeriodUs": 100
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      2000,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 20000,
+      "sensorPixels": null,
+      "actualObjectPixelMm": 0.1,
+      "lineRateKHz": 10,
+      "linePeriodUs": 100
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      600,
+      0.3,
+      3,
+      60
+    ],
+    "expected": {
+      "objectPixelMm": 0.09999999999999999,
+      "requiredPixels": 6000,
+      "sensorPixels": 8192,
+      "actualObjectPixelMm": 0.0732421875,
+      "lineRateKHz": 13.653333333333334,
+      "linePeriodUs": 73.2421875
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      50.60402860864997,
+      0.08309569647535682,
+      3.7157789724878967,
+      127.98081121779978
+    ],
+    "expected": {
+      "objectPixelMm": 0.022362927690427227,
+      "requiredPixels": 2263,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.012354499172033684,
+      "lineRateKHz": 172.6507477636219,
+      "linePeriodUs": 5.79203978524965
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1385.0442706421018,
+      0.2749233382754028,
+      3.479447026271373,
+      110.66976885683835
+    ],
+    "expected": {
+      "objectPixelMm": 0.07901351456125334,
+      "requiredPixels": 17530,
+      "sensorPixels": null,
+      "actualObjectPixelMm": 0.07900994128021117,
+      "lineRateKHz": 23.345114775777525,
+      "linePeriodUs": 42.835514393683006
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      914.1501756198704,
+      1.6169008321128786,
+      1.199271587189287,
+      149.7602444831282
+    ],
+    "expected": {
+      "objectPixelMm": 1.3482357535897123,
+      "requiredPixels": 679,
+      "sensorPixels": 1024,
+      "actualObjectPixelMm": 0.8927247808787797,
+      "lineRateKHz": 2.795939048831812,
+      "linePeriodUs": 357.66158794406334
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1468.7140513956547,
+      0.19733508182689546,
+      4.498034647200257,
+      93.05883485265076
+    ],
+    "expected": {
+      "objectPixelMm": 0.04387140102393923,
+      "requiredPixels": 33478,
+      "sensorPixels": null,
+      "actualObjectPixelMm": 0.0438710213093869,
+      "lineRateKHz": 35.35319066177417,
+      "linePeriodUs": 28.28599006995019
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      614.7252730838954,
+      1.9690425737760961,
+      3.0306265051476657,
+      191.55283130146563
+    ],
+    "expected": {
+      "objectPixelMm": 0.6497146944473633,
+      "requiredPixels": 947,
+      "sensorPixels": 1024,
+      "actualObjectPixelMm": 0.6003176494959916,
+      "lineRateKHz": 5.318096496143543,
+      "linePeriodUs": 188.03720480159723
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1510.5174998566508,
+      1.3774011346511543,
+      3.114477895665914,
+      100.98492677696049
+    ],
+    "expected": {
+      "objectPixelMm": 0.44225747646754415,
+      "requiredPixels": 3416,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.36877868648844014,
+      "lineRateKHz": 4.563935429609216,
+      "linePeriodUs": 219.10914723121408
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      450.9276104904711,
+      0.8966048142872751,
+      4.376593680586666,
+      32.06073536910117
+    ],
+    "expected": {
+      "objectPixelMm": 0.20486361762673125,
+      "requiredPixels": 2202,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.11008974865490018,
+      "lineRateKHz": 4.853727036474939,
+      "linePeriodUs": 206.02724308251555
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      153.1538576632738,
+      1.7553718934766949,
+      2.5578131028451025,
+      2.4141243416815996
+    ],
+    "expected": {
+      "objectPixelMm": 0.6862784038146347,
+      "requiredPixels": 224,
+      "sensorPixels": 1024,
+      "actualObjectPixelMm": 0.14956431412429083,
+      "lineRateKHz": 0.26901741856186984,
+      "linePeriodUs": 3717.231417005868
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      714.0007410012186,
+      0.6333560167811811,
+      3.86492160288617,
+      193.45535866357386
+    ],
+    "expected": {
+      "objectPixelMm": 0.1638729272822031,
+      "requiredPixels": 4358,
+      "sensorPixels": 8192,
+      "actualObjectPixelMm": 0.08715829357925031,
+      "lineRateKHz": 36.993105822964694,
+      "linePeriodUs": 27.032063887407283
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      43.19809887558222,
+      1.6095104503445328,
+      2.5112391975708306,
+      65.22705803997815
+    ],
+    "expected": {
+      "objectPixelMm": 0.6409227969607367,
+      "requiredPixels": 68,
+      "sensorPixels": 1024,
+      "actualObjectPixelMm": 0.04218564343318576,
+      "lineRateKHz": 25.76984835424944,
+      "linePeriodUs": 38.805040148212605
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1452.4819189496338,
+      1.1436554647050798,
+      4.336310421582311,
+      132.39296644367278
+    ],
+    "expected": {
+      "objectPixelMm": 0.26373929758648645,
+      "requiredPixels": 5508,
+      "sensorPixels": 8192,
+      "actualObjectPixelMm": 0.17730492174678147,
+      "lineRateKHz": 12.444941849268966,
+      "linePeriodUs": 80.35393110806231
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      955.1243674755096,
+      0.3724988426081836,
+      5.645320831332356,
+      154.4845341462642
+    ],
+    "expected": {
+      "objectPixelMm": 0.06598364446193396,
+      "requiredPixels": 14476,
+      "sensorPixels": 16384,
+      "actualObjectPixelMm": 0.05829616500705015,
+      "lineRateKHz": 44.166580005043016,
+      "linePeriodUs": 22.64155386008648
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      705.600537341088,
+      1.5013595118187368,
+      2.6588650713674724,
+      143.53031224943697
+    ],
+    "expected": {
+      "objectPixelMm": 0.5646617904708408,
+      "requiredPixels": 1250,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.34453151237357815,
+      "lineRateKHz": 6.9432600064463745,
+      "linePeriodUs": 144.0245646960597
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      884.0794148668647,
+      1.5728443029336632,
+      3.213691503275186,
+      42.19315971620381
+    ],
+    "expected": {
+      "objectPixelMm": 0.4894198156016912,
+      "requiredPixels": 1807,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.43167940179046127,
+      "lineRateKHz": 1.6290314656818903,
+      "linePeriodUs": 613.8616847289771
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      705.4265653528273,
+      1.3937278321944178,
+      3.605048397090286,
+      175.54026290215552
+    ],
+    "expected": {
+      "objectPixelMm": 0.38660447202853815,
+      "requiredPixels": 1825,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.3444465651136852,
+      "lineRateKHz": 8.493831394148568,
+      "linePeriodUs": 117.73249945706523
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      607.4060373753309,
+      1.901285509299487,
+      4.711256685201079,
+      29.57096758671105
+    ],
+    "expected": {
+      "objectPixelMm": 0.403562284193042,
+      "requiredPixels": 1506,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.2965849791871733,
+      "lineRateKHz": 1.6617478778906152,
+      "linePeriodUs": 601.7760054367436
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1047.7689858339727,
+      0.7503296702168882,
+      2.791134278755635,
+      159.62742350436747
+    ],
+    "expected": {
+      "objectPixelMm": 0.26882607401869824,
+      "requiredPixels": 3898,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.25580297505712224,
+      "lineRateKHz": 10.400414841977618,
+      "linePeriodUs": 96.15001085955261
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1214.916513748467,
+      0.4021988349966705,
+      1.594896946568042,
+      81.81304137594998
+    ],
+    "expected": {
+      "objectPixelMm": 0.2521785723285362,
+      "requiredPixels": 4818,
+      "sensorPixels": 8192,
+      "actualObjectPixelMm": 0.1483052384946859,
+      "lineRateKHz": 9.194217975301157,
+      "linePeriodUs": 108.76400828067652
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1331.8242328055203,
+      1.4969500905834139,
+      3.6791607565246522,
+      50.543762439861894
+    ],
+    "expected": {
+      "objectPixelMm": 0.4068727053931283,
+      "requiredPixels": 3274,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.32515240058728523,
+      "lineRateKHz": 2.590772939528794,
+      "linePeriodUs": 385.9851956697828
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      607.9160426557064,
+      1.7900045986287296,
+      5.066671079490334,
+      75.35714048333466
+    ],
+    "expected": {
+      "objectPixelMm": 0.35329007360959175,
+      "requiredPixels": 1721,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.29683400520298164,
+      "lineRateKHz": 4.231160579226976,
+      "linePeriodUs": 236.34177462078216
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1268.5746289603412,
+      1.4344962283037603,
+      3.6413831557147205,
+      180.10423637367785
+    ],
+    "expected": {
+      "objectPixelMm": 0.3939426769886844,
+      "requiredPixels": 3221,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.3097106027735208,
+      "lineRateKHz": 9.692071391852487,
+      "linePeriodUs": 103.17711865397905
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      966.9761801883578,
+      1.8905733141116798,
+      2.9195192237384617,
+      157.64932508952916
+    ],
+    "expected": {
+      "objectPixelMm": 0.6475632353229686,
+      "requiredPixels": 1494,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.4721563379825966,
+      "lineRateKHz": 5.5648702349707735,
+      "linePeriodUs": 179.6987095432697
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1257.9368231631815,
+      0.24290353870019316,
+      4.087227211799473,
+      123.2024152521044
+    ],
+    "expected": {
+      "objectPixelMm": 0.05942990837381185,
+      "requiredPixels": 21167,
+      "sensorPixels": null,
+      "actualObjectPixelMm": 0.059429150241563825,
+      "lineRateKHz": 34.55162288521124,
+      "linePeriodUs": 28.942200582653943
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      188.45827735960484,
+      1.2076319406740368,
+      5.445465991739184,
+      19.40958115644753
+    ],
+    "expected": {
+      "objectPixelMm": 0.22176833764199874,
+      "requiredPixels": 850,
+      "sensorPixels": 1024,
+      "actualObjectPixelMm": 0.1840412864839891,
+      "lineRateKHz": 1.757719832621732,
+      "linePeriodUs": 568.918880836912
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      434.6602279506624,
+      1.6100420474074781,
+      4.652742195408791,
+      76.32610730268061
+    ],
+    "expected": {
+      "objectPixelMm": 0.3460415341723053,
+      "requiredPixels": 1257,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.21223643942903436,
+      "lineRateKHz": 5.993795371804491,
+      "linePeriodUs": 166.83919586312808
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      289.786917604506,
+      0.6141701328568161,
+      5.406323593575507,
+      79.39744542725384
+    ],
+    "expected": {
+      "objectPixelMm": 0.11360217756603627,
+      "requiredPixels": 2551,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.0707487591807876,
+      "lineRateKHz": 18.70408431813526,
+      "linePeriodUs": 53.46425855396791
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1182.9754570312798,
+      1.4856226003728807,
+      1.4525540373288095,
+      148.57298403419554
+    ],
+    "expected": {
+      "objectPixelMm": 1.0227658057423343,
+      "requiredPixels": 1157,
+      "sensorPixels": 2048,
+      "actualObjectPixelMm": 0.5776247348785546,
+      "lineRateKHz": 4.286894675814998,
+      "linePeriodUs": 233.26908534553306
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1283.473354279995,
+      1.1688464905135334,
+      2.0668949619866908,
+      181.67763042636216
+    ],
+    "expected": {
+      "objectPixelMm": 0.5655084133496765,
+      "requiredPixels": 2270,
+      "sensorPixels": 4096,
+      "actualObjectPixelMm": 0.3133479868847644,
+      "lineRateKHz": 9.66325182813313,
+      "linePeriodUs": 103.48483282704562
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      619.9927627854049,
+      0.4601031138561666,
+      4.39431845350191,
+      165.16620523668826
+    ],
+    "expected": {
+      "objectPixelMm": 0.10470408977517373,
+      "requiredPixels": 5922,
+      "sensorPixels": 8192,
+      "actualObjectPixelMm": 0.07568271030095275,
+      "lineRateKHz": 36.372509339738635,
+      "linePeriodUs": 27.493291448755066
+    }
+  },
+  {
+    "kind": "line",
+    "input": [
+      1519.8889481648803,
+      0.05739480881020427,
+      4.2906768773682415,
+      5.385649459436536
+    ],
+    "expected": {
+      "objectPixelMm": 0.013376632743644945,
+      "requiredPixels": 113623,
+      "sensorPixels": null,
+      "actualObjectPixelMm": 0.013376595831520734,
+      "lineRateKHz": 6.710289034257058,
+      "linePeriodUs": 149.02487730332422
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      100,
+      300
+    ],
+    "expected": {
+      "magnification": 0.084456,
+      "focalMm": 23.363603502585626,
+      "lower": {
+        "focalMm": 16,
+        "fovWidthMm": 149.9094
+      },
+      "upper": {
+        "focalMm": 25,
+        "fovWidthMm": 92.9016
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1000,
+      10,
+      10,
+      50
+    ],
+    "expected": {
+      "magnification": 1,
+      "focalMm": 25,
+      "lower": {
+        "focalMm": 25,
+        "fovWidthMm": 10
+      },
+      "upper": {
+        "focalMm": 35,
+        "fovWidthMm": 4.285714285714286
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1000,
+      10,
+      1000,
+      300
+    ],
+    "expected": {
+      "magnification": 0.01,
+      "focalMm": 2.9702970297029703,
+      "lower": null,
+      "upper": {
+        "focalMm": 4,
+        "fovWidthMm": 740
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1000,
+      10,
+      5,
+      1000
+    ],
+    "expected": {
+      "magnification": 2,
+      "focalMm": 666.6666666666666,
+      "lower": {
+        "focalMm": 100,
+        "fovWidthMm": 90
+      },
+      "upper": null
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1000,
+      10,
+      20,
+      10
+    ],
+    "expected": {
+      "magnification": 0.5,
+      "focalMm": 3.3333333333333335,
+      "lower": null,
+      "upper": {
+        "focalMm": 4,
+        "fovWidthMm": 15
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      185.95015792176127,
+      183.94611832220107
+    ],
+    "expected": {
+      "magnification": 0.02671683668099003,
+      "focalMm": 4.786576226024507,
+      "lower": {
+        "focalMm": 4,
+        "fovWidthMm": 223.49307895617372
+      },
+      "upper": {
+        "focalMm": 6,
+        "fovWidthMm": 147.3393859707825
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      265.56740700267255,
+      1388.5253298608586
+    ],
+    "expected": {
+      "magnification": 0.03180209535244288,
+      "focalMm": 42.79698126066873,
+      "lower": {
+        "focalMm": 35,
+        "fovWidthMm": 326.6095293106534
+      },
+      "upper": {
+        "focalMm": 50,
+        "fovWidthMm": 226.09299051745737
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      4096,
+      3.45,
+      502.9295349866152,
+      476.7727461690083
+    ],
+    "expected": {
+      "magnification": 0.028097773180841498,
+      "focalMm": 13.030134711037181,
+      "lower": {
+        "focalMm": 12,
+        "fovWidthMm": 547.3163858886243
+      },
+      "upper": {
+        "focalMm": 16,
+        "fovWidthMm": 406.95448941646816
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      5328,
+      2.74,
+      179.80630927719176,
+      1414.9508121004328
+    ],
+    "expected": {
+      "magnification": 0.08119136674728374,
+      "focalMm": 106.25481653653041,
+      "lower": {
+        "focalMm": 100,
+        "fovWidthMm": 191.96598719626832
+      },
+      "upper": null
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      461.5378107316792,
+      297.3264042334631
+    ],
+    "expected": {
+      "magnification": 0.01076401517813718,
+      "focalMm": 3.166343360043248,
+      "lower": null,
+      "upper": {
+        "focalMm": 4,
+        "fovWidthMm": 364.3113940579612
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      372.3695548158139,
+      923.7913371575996
+    ],
+    "expected": {
+      "magnification": 0.02268069419417887,
+      "focalMm": 20.487556806587037,
+      "lower": {
+        "focalMm": 16,
+        "fovWidthMm": 479.177657318639
+      },
+      "upper": {
+        "focalMm": 25,
+        "fovWidthMm": 303.633284683929
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      4096,
+      3.45,
+      219.86140426248312,
+      535.8919884124771
+    ],
+    "expected": {
+      "magnification": 0.06427321815487619,
+      "focalMm": 32.363402640536236,
+      "lower": {
+        "focalMm": 25,
+        "fovWidthMm": 288.78067466617586
+      },
+      "upper": {
+        "focalMm": 35,
+        "fovWidthMm": 202.2344247615542
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      5328,
+      2.74,
+      498.70474589057267,
+      1175.562475672923
+    ],
+    "expected": {
+      "magnification": 0.029273272653401412,
+      "focalMm": 33.43384287320279,
+      "lower": {
+        "focalMm": 25,
+        "fovWidthMm": 671.8695769942326
+      },
+      "upper": {
+        "focalMm": 35,
+        "fovWidthMm": 475.7357778530233
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      337.9738104902208,
+      694.8206635238603
+    ],
+    "expected": {
+      "magnification": 0.01469936381400105,
+      "focalMm": 10.065465775235273,
+      "lower": {
+        "focalMm": 8,
+        "fovWidthMm": 426.51563204831723
+      },
+      "upper": {
+        "focalMm": 12,
+        "fovWidthMm": 282.68775469887817
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      249.68467093072832,
+      754.7448709188029
+    ],
+    "expected": {
+      "magnification": 0.03382506410392779,
+      "focalMm": 24.69401693512513,
+      "lower": {
+        "focalMm": 16,
+        "fovWidthMm": 389.94648011449016
+      },
+      "upper": {
+        "focalMm": 25,
+        "fovWidthMm": 246.5253312732737
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      4096,
+      3.45,
+      196.7893598973751,
+      551.9514941656962
+    ],
+    "expected": {
+      "magnification": 0.07180876042977816,
+      "focalMm": 36.97950051976585,
+      "lower": {
+        "focalMm": 35,
+        "fovWidthMm": 208.71842726726533
+      },
+      "upper": {
+        "focalMm": 50,
+        "fovWidthMm": 141.86353908708574
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      5328,
+      2.74,
+      481.64270491339266,
+      594.2898540338501
+    ],
+    "expected": {
+      "magnification": 0.030310269108353036,
+      "focalMm": 17.483165939633558,
+      "lower": {
+        "focalMm": 16,
+        "fovWidthMm": 527.6432286175656
+      },
+      "upper": {
+        "focalMm": 25,
+        "fovWidthMm": 332.43612711524196
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      67.79588455334306,
+      958.3104193257168
+    ],
+    "expected": {
+      "magnification": 0.07327878429097102,
+      "focalMm": 65.42924683631982,
+      "lower": {
+        "focalMm": 50,
+        "fovWidthMm": 90.24972326420323
+      },
+      "upper": {
+        "focalMm": 75,
+        "fovWidthMm": 58.51048217613548
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      344.9433660041541,
+      692.9961530072615
+    ],
+    "expected": {
+      "magnification": 0.02448401921113709,
+      "focalMm": 16.56183093664936,
+      "lower": {
+        "focalMm": 16,
+        "fovWidthMm": 357.35241936488296
+      },
+      "upper": {
+        "focalMm": 25,
+        "fovWidthMm": 225.66513239352514
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      4096,
+      3.45,
+      435.2287903800607,
+      231.02407074067742
+    ],
+    "expected": {
+      "magnification": 0.032468440306212334,
+      "focalMm": 7.265104634013991,
+      "lower": {
+        "focalMm": 6,
+        "fovWidthMm": 529.9766914084436
+      },
+      "upper": {
+        "focalMm": 8,
+        "fovWidthMm": 393.94971855633264
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      5328,
+      2.74,
+      75.15052844770253,
+      924.1951954131946
+    ],
+    "expected": {
+      "magnification": 0.19425971182836452,
+      "focalMm": 150.33069486976743,
+      "lower": {
+        "focalMm": 100,
+        "fovWidthMm": 120.32194883182514
+      },
+      "upper": null
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      297.24903566762805,
+      977.3859350057319
+    ],
+    "expected": {
+      "magnification": 0.01671325859423483,
+      "focalMm": 16.06677570105155,
+      "lower": {
+        "focalMm": 16,
+        "fovWidthMm": 298.51033281927977
+      },
+      "upper": {
+        "focalMm": 25,
+        "fovWidthMm": 189.25813300433904
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      235.8557917084545,
+      709.1825048951432
+    ],
+    "expected": {
+      "magnification": 0.03580832142735658,
+      "focalMm": 24.516732063852363,
+      "lower": {
+        "focalMm": 16,
+        "fovWidthMm": 365.8963852089014
+      },
+      "upper": {
+        "focalMm": 25,
+        "fovWidthMm": 231.13327053369687
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      4096,
+      3.45,
+      297.68751583993435,
+      561.0123594338074
+    ],
+    "expected": {
+      "magnification": 0.04746991139392726,
+      "focalMm": 25.42431692169684,
+      "lower": {
+        "focalMm": 25,
+        "fovWidthMm": 302.9799141452408
+      },
+      "upper": {
+        "focalMm": 35,
+        "fovWidthMm": 212.376738675172
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      5328,
+      2.74,
+      327.22950586117804,
+      203.8326914003119
+    ],
+    "expected": {
+      "magnification": 0.04461309184689867,
+      "focalMm": 8.705238957674723,
+      "lower": {
+        "focalMm": 8,
+        "fovWidthMm": 357.36332857494517
+      },
+      "upper": {
+        "focalMm": 12,
+        "fovWidthMm": 233.37597904996346
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      164.9183544702828,
+      296.02590166497976
+    ],
+    "expected": {
+      "magnification": 0.030123996907179915,
+      "focalMm": 8.656708680677898,
+      "lower": {
+        "focalMm": 8,
+        "fovWidthMm": 178.86408493395243
+      },
+      "upper": {
+        "focalMm": 12,
+        "fovWidthMm": 117.58672328930162
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      299.3569532316178,
+      21.835535163991153
+    ],
+    "expected": {
+      "magnification": 0.02821247313225255,
+      "focalMm": 0.5991314686796446,
+      "lower": null,
+      "upper": {
+        "focalMm": 4,
+        "fovWidthMm": 37.65794894525092
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      4096,
+      3.45,
+      59.42360054701567,
+      1330.203523025848
+    ],
+    "expected": {
+      "magnification": 0.23780450645732018,
+      "focalMm": 255.55601925081325,
+      "lower": {
+        "focalMm": 100,
+        "fovWidthMm": 173.84252024582864
+      },
+      "upper": null
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      5328,
+      2.74,
+      134.42218628711998,
+      1392.9906644439325
+    ],
+    "expected": {
+      "magnification": 0.1086035006811879,
+      "focalMm": 136.4632733721911,
+      "lower": {
+        "focalMm": 100,
+        "fovWidthMm": 188.7600867283093
+      },
+      "upper": null
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      56.61183198913932,
+      553.0271256389096
+    ],
+    "expected": {
+      "magnification": 0.08775550667487822,
+      "focalMm": 44.615885939063,
+      "lower": {
+        "focalMm": 35,
+        "fovWidthMm": 73.53025029068866
+      },
+      "upper": {
+        "focalMm": 50,
+        "fovWidthMm": 49.98077520348206
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      286.8020217772573,
+      29.99832700472325
+    ],
+    "expected": {
+      "magnification": 0.029447491156666998,
+      "focalMm": 0.8581063888881302,
+      "lower": null,
+      "upper": {
+        "focalMm": 4,
+        "fovWidthMm": 54.892867637772675
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      4096,
+      3.45,
+      116.45316541194916,
+      239.57393328193575
+    ],
+    "expected": {
+      "magnification": 0.12134663707947617,
+      "focalMm": 25.925516851222547,
+      "lower": {
+        "focalMm": 25,
+        "fovWidthMm": 121.28748663974764
+      },
+      "upper": {
+        "focalMm": 35,
+        "fovWidthMm": 82.59643331410545
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      5328,
+      2.74,
+      395.13269112445414,
+      352.1837553521618
+    ],
+    "expected": {
+      "magnification": 0.03694637352949841,
+      "focalMm": 12.548298454406332,
+      "lower": {
+        "focalMm": 12,
+        "fovWidthMm": 413.85394941122604
+      },
+      "upper": {
+        "focalMm": 16,
+        "fovWidthMm": 306.74078205841954
+      }
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      1440,
+      3.45,
+      16.493172142654657,
+      516.1842159973457
+    ],
+    "expected": {
+      "magnification": 0.30121555495996755,
+      "focalMm": 119.49035998728108,
+      "lower": {
+        "focalMm": 100,
+        "fovWidthMm": 20.676031850748135
+      },
+      "upper": null
+    }
+  },
+  {
+    "kind": "focal",
+    "input": [
+      2448,
+      3.45,
+      305.4116470646113,
+      589.5926257176325
+    ],
+    "expected": {
+      "magnification": 0.027653169357399435,
+      "focalMm": 15.865376779831866,
+      "lower": {
+        "focalMm": 12,
+        "fovWidthMm": 406.5096899800698
+      },
+      "upper": {
+        "focalMm": 16,
+        "fovWidthMm": 302.77086748505235
+      }
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      0.3,
+      40
+    ],
+    "expected": {
+      "fovWidthMm": 28.152000000000005,
+      "fovHeightMm": 23.552000000000003,
+      "objectPixelUm": 11.500000000000002,
+      "fieldDiagonalMm": 36.70465648933389,
+      "magnificationForTarget": 0.21114000000000002
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      0.3,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 28.152000000000005,
+      "fovHeightMm": 23.552000000000003,
+      "objectPixelUm": 11.500000000000002,
+      "fieldDiagonalMm": 36.70465648933389,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      2.7684656038880346,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 1.7944958366190058,
+      "fovHeightMm": 1.3458718774642544,
+      "objectPixelUm": 1.246177664318754,
+      "fieldDiagonalMm": 2.243119795773757,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      2.953583622537553,
+      21.839405307546258
+    ],
+    "expected": {
+      "fovWidthMm": 2.8594416408444245,
+      "fovHeightMm": 2.392212614562656,
+      "objectPixelUm": 1.1680725657044218,
+      "fieldDiagonalMm": 3.728148024243103,
+      "magnificationForTarget": 0.3867138267305181
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      4096,
+      3000,
+      3.45,
+      0.43905362877994775,
+      70.89292084798217
+    ],
+    "expected": {
+      "fovWidthMm": 32.18558980885343,
+      "fovHeightMm": 23.573430035781314,
+      "objectPixelUm": 7.857810011927105,
+      "fieldDiagonalMm": 39.89509738045072,
+      "magnificationForTarget": 0.19933160929145466
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      5328,
+      4608,
+      2.74,
+      0.5572513921186328,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 26.19772728516054,
+      "fovHeightMm": 22.657493868246952,
+      "objectPixelUm": 4.916990856824425,
+      "fieldDiagonalMm": 34.636439529739384,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      1.6177381586283446,
+      17.56906841415912
+    ],
+    "expected": {
+      "fovWidthMm": 3.07095432811716,
+      "fovHeightMm": 2.3032157460878704,
+      "objectPixelUm": 2.1326071723035835,
+      "fieldDiagonalMm": 3.83869291014645,
+      "magnificationForTarget": 0.2827696883459245
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      1.1383550196886063,
+      87.08547671791166
+    ],
+    "expected": {
+      "fovWidthMm": 7.419126594013061,
+      "fovHeightMm": 6.206851006756025,
+      "objectPixelUm": 3.03068896814259,
+      "fieldDiagonalMm": 9.673078043625004,
+      "magnificationForTarget": 0.09698057952139473
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      4096,
+      3000,
+      3.45,
+      1.1196271676570178,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 12.621344326229227,
+      "fovHeightMm": 9.24414867643742,
+      "objectPixelUm": 3.0813828921458075,
+      "fieldDiagonalMm": 15.644571497913214,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      5328,
+      4608,
+      2.74,
+      2.155516188777983,
+      41.95993909612298
+    ],
+    "expected": {
+      "fovWidthMm": 6.772725751726498,
+      "fovHeightMm": 5.857492542033729,
+      "objectPixelUm": 1.2711572356844028,
+      "fieldDiagonalMm": 8.95433040422789,
+      "magnificationForTarget": 0.3479204287345807
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      1.6992308555170894,
+      83.35128686390817
+    ],
+    "expected": {
+      "fovWidthMm": 2.923675722971849,
+      "fovHeightMm": 2.1927567922288866,
+      "objectPixelUm": 2.0303303631748952,
+      "fieldDiagonalMm": 3.654594653714811,
+      "magnificationForTarget": 0.05960315895436027
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      3.0249577613547443,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 2.7919728691410195,
+      "fovHeightMm": 2.335768151961114,
+      "objectPixelUm": 1.1405117929497628,
+      "fieldDiagonalMm": 3.640182050630899,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      4096,
+      3000,
+      3.45,
+      0.5619908973574639,
+      74.81739559676498
+    ],
+    "expected": {
+      "fovWidthMm": 25.144891254371352,
+      "fovHeightMm": 18.416668399197764,
+      "objectPixelUm": 6.138889466399255,
+      "fieldDiagonalMm": 31.167919903647253,
+      "magnificationForTarget": 0.188875860851417
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      5328,
+      4608,
+      2.74,
+      4.010500100627541,
+      19.35672374907881
+    ],
+    "expected": {
+      "fovWidthMm": 3.64012458139963,
+      "fovHeightMm": 3.148215854183464,
+      "objectPixelUm": 0.6832065655780085,
+      "fieldDiagonalMm": 4.81266766280843,
+      "magnificationForTarget": 0.7541937462787192
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      1.018209307640791,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 4.879153984077148,
+      "fovHeightMm": 3.659365488057861,
+      "objectPixelUm": 3.388301377831353,
+      "fieldDiagonalMm": 6.098942480096436,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      1.5920726789161563,
+      96.7536201607436
+    ],
+    "expected": {
+      "fovWidthMm": 5.304782948570888,
+      "fovHeightMm": 4.437988349131201,
+      "objectPixelUm": 2.166986498599219,
+      "fieldDiagonalMm": 6.916390873748585,
+      "magnificationForTarget": 0.08728975707543275
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      4096,
+      3000,
+      3.45,
+      3.7781943606212733,
+      51.559625416994095
+    ],
+    "expected": {
+      "fovWidthMm": 3.7401993257107913,
+      "fovHeightMm": 2.739403803010833,
+      "objectPixelUm": 0.9131346010036111,
+      "fieldDiagonalMm": 4.636100105907731,
+      "magnificationForTarget": 0.27407491590003574
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      5328,
+      4608,
+      2.74,
+      2.414160775206983,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 6.047120038535276,
+      "fovHeightMm": 5.229941654949428,
+      "objectPixelUm": 1.1349699772025668,
+      "fieldDiagonalMm": 7.9949953392500515,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      1.7086232949048281,
+      32.10558375809342
+    ],
+    "expected": {
+      "fovWidthMm": 2.907604042865822,
+      "fovHeightMm": 2.1807030321493666,
+      "objectPixelUm": 2.0191694742123767,
+      "fieldDiagonalMm": 3.6345050535822776,
+      "magnificationForTarget": 0.15473943839278828
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      0.8664695091545582,
+      81.34993455838412
+    ],
+    "expected": {
+      "fovWidthMm": 9.747140448416518,
+      "fovHeightMm": 8.154470440505323,
+      "objectPixelUm": 3.981675019777989,
+      "fieldDiagonalMm": 12.708349030705461,
+      "magnificationForTarget": 0.10381815358362297
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      4096,
+      3000,
+      3.45,
+      2.9871036645025013,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 4.730736387869396,
+      "fovHeightMm": 3.46489481533403,
+      "objectPixelUm": 1.154964938444677,
+      "fieldDiagonalMm": 5.863903380244275,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      5328,
+      4608,
+      2.74,
+      3.471427917666733,
+      41.22315276414156
+    ],
+    "expected": {
+      "fovWidthMm": 4.205393384579423,
+      "fovHeightMm": 3.63709698125788,
+      "objectPixelUm": 0.7893005601688107,
+      "fieldDiagonalMm": 5.560018702319225,
+      "magnificationForTarget": 0.35413885210397755
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      1.7284612005576492,
+      49.35325280763209
+    ],
+    "expected": {
+      "fovWidthMm": 2.874232871641658,
+      "fovHeightMm": 2.1556746537312437,
+      "objectPixelUm": 1.9959950497511516,
+      "fieldDiagonalMm": 3.5927910895520725,
+      "magnificationForTarget": 0.10066205806867785
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      3.919456843473017,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 2.154788364123531,
+      "fovHeightMm": 1.8026987621425619,
+      "objectPixelUm": 0.8802240049524227,
+      "fieldDiagonalMm": 2.809419107429948,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      4096,
+      3000,
+      3.45,
+      0.6466538153588772,
+      63.407053160481155
+    ],
+    "expected": {
+      "fovWidthMm": 21.85280541823994,
+      "fovHeightMm": 16.005472718437453,
+      "objectPixelUm": 5.335157572812485,
+      "fieldDiagonalMm": 27.0872712097048,
+      "magnificationForTarget": 0.22286479651142913
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      5328,
+      4608,
+      2.74,
+      4.000749887153506,
+      82.50465203542262
+    ],
+    "expected": {
+      "fovWidthMm": 3.64899591620981,
+      "fovHeightMm": 3.155888359965241,
+      "objectPixelUm": 0.6848716058952345,
+      "fieldDiagonalMm": 4.824396598236921,
+      "magnificationForTarget": 0.1769442042338676
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      1.231442365050316,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 4.034293557698911,
+      "fovHeightMm": 3.025720168274183,
+      "objectPixelUm": 2.8015927484020215,
+      "fieldDiagonalMm": 5.042866947123638,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      1.3469572683796287,
+      78.53553731925786
+    ],
+    "expected": {
+      "fovWidthMm": 6.270132095697396,
+      "fovHeightMm": 5.245600707511547,
+      "objectPixelUm": 2.5613284704646224,
+      "fieldDiagonalMm": 8.175015796935213,
+      "magnificationForTarget": 0.10753857792641648
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      4096,
+      3000,
+      3.45,
+      1.6045253986492753,
+      93.3364644087851
+    ],
+    "expected": {
+      "fovWidthMm": 8.80709025353912,
+      "fovHeightMm": 6.450505556791345,
+      "objectPixelUm": 2.1501685189304487,
+      "fieldDiagonalMm": 10.916678096938636,
+      "magnificationForTarget": 0.1514006352127254
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      5328,
+      4608,
+      2.74,
+      2.1310732124373315,
+      null
+    ],
+    "expected": {
+      "fovWidthMm": 6.850407538698911,
+      "fovHeightMm": 5.924676790226085,
+      "objectPixelUm": 1.2857371506567026,
+      "fieldDiagonalMm": 9.057034752881682,
+      "magnificationForTarget": null
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      1440,
+      1080,
+      3.45,
+      3.383204140886664,
+      74.17203166056424
+    ],
+    "expected": {
+      "fovWidthMm": 1.4684304561941082,
+      "fovHeightMm": 1.1013228421455812,
+      "objectPixelUm": 1.0197433723570195,
+      "fieldDiagonalMm": 1.8355380702426352,
+      "magnificationForTarget": 0.06697942457252906
+    }
+  },
+  {
+    "kind": "tele",
+    "input": [
+      2448,
+      2048,
+      3.45,
+      3.0342639192938803,
+      81.11336344387382
+    ],
+    "expected": {
+      "fovWidthMm": 2.7834098234821383,
+      "fovHeightMm": 2.3286042967693708,
+      "objectPixelUm": 1.1370138167819193,
+      "fieldDiagonalMm": 3.6290175277049355,
+      "magnificationForTarget": 0.10412094433544124
+    }
+  }
+]
