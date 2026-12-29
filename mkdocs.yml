@@ -1,0 +1,21 @@
+site_name: Machine Vision Calculators
+site_description: Offline Python calculators and formulas for line-scan cameras, conventional lenses and telecentric lenses.
+site_author: Deyi Vision
+site_url: https://deyivision-machine-vision-calculators.readthedocs.io/en/latest/
+repo_url: https://github.com/deyivision/machine-vision-calculators
+repo_name: deyivision/machine-vision-calculators
+edit_uri: edit/main/docs/
+docs_dir: docs
+theme:
+  name: mkdocs
+  language: en
+nav:
+  - Home: index.md
+  - Formulas: formulas.md
+  - Usage and measurement: usage.md
+markdown_extensions:
+  - fenced_code
+  - tables
+hooks:
+  - docs_hooks.py
+copyright: Copyright (c) 2026 Deyi Vision. MIT License.
